@@ -8,3 +8,5 @@
 라인 6
 
 # dummy.txt 파일에 reset을 위한 dummy text1 추가 후
+
+dummy text2
